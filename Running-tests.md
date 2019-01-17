@@ -1,7 +1,7 @@
 Open `Puzzle.kt` file for any puzzle. Locate class with `Test` suffix (`PuzzleTest`). Click on the green
 green arrow close to line number to run one or more tests in the class. 
 
-https://github.com/igorwojda/kotlin-coding-puzzle/blob/master/misc/image/RunTest.png?raw=true
+![](https://github.com/igorwojda/kotlin-coding-puzzle/blob/master/misc/image/RunTest.png?raw=true)
 
 After running the test you can rerun the last configuration using `Run command` (`⌘ + R`).
 
