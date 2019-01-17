@@ -4,8 +4,8 @@ This repository contains [Android Studio](https://developer.android.com/studio/)
 2. Install git `brew install git` using cmd
 3. Import project by using Android Studio menu: `File -> New -> Project From Version Control -> Git`
 4. Enter Repository URL `https://github.com/igorwojda/kotlin-coding-puzzle.git`  and click `clone`
-5. Navigate to [app/src/test/java/com/igorwojda](/app/src/test/java/com/igorwojda/) folder in `Project` view or
-   [app/java/com (test)/igorwojda](/app/src/test/java/com/igorwojda/) in `Tests`/`Android` view in project panel.
+5. Navigate to `/app/src/test/java/com/igorwojda` folder in `Project` view or
+   `app/java/com (test)/igorwojda](/app/src/test/java/com/igorwojda/` in `Tests`/`Android` view in project panel.
 6. Optionally install [Markdown Navigator](https://plugins.jetbrains.com/plugin/7896-markdown-navigator) plugin for Android Studio to have
    nice preview of markdown files containing puzzles description.
 
