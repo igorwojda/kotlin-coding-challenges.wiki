@@ -26,14 +26,13 @@ This may sound a bit abstract, so let's translate this method into more concrete
 
 ### Break it down
 
-Write exact, atomic steps we need to take to solve the problem. They can be written on a piece of paper or as comments in the
-the file containing code.
+Write exact, atomic steps we need to take to solve the problem. They can be written on a piece of paper or as comments in the file containing code.
+
+This forces you to think about the code you'll write before you write it and helps you catch any issues or misunderstandings before you dive into details (e.g. language syntax).
 
 ### Solve the problem
 
-Now when you have to concede defined steps solving the problem should be much easier. However, if you struggle to get back to
-previous steps to make sure that you have a good understanding of the problem and you know exactly what to do. You can
-also try a few alternative approaches such as solving a similar problem or solve a simplified version of the current problem by temporally excluding the most difficult part.
+Now when you have to concede defined steps solving the problem should be much easier. However, if you struggle to get back to previous steps to make sure that you have a good understanding of the problem and you know exactly what to do. You can also try a few alternative approaches such as solving a similar problem or solve a simplified version of the current problem by temporally excluding the most difficult part.
 
 ### Refactor & Simplify
 
