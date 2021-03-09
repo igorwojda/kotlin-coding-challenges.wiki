@@ -1,13 +1,10 @@
 Copy all files from [Puzzle template folder](https://github.com/igorwojda/kotlin-coding-challenges/tree/main/misc/template/puzzle) into new puzzle folder and update files accordingly:
 
-1. `PuzzleName.md`
-   1. Update description (install [Markdown Navigator plugin](https://plugins.jetbrains.com/plugin/7896-markdown-navigator) to have live
-      markdown preview in the IDE)
-2. `Puzzle.kt` file and change the name of the test
-   1. Rename test class
+1. `desc.md` - add description
+2. `challenge.kt`
    2. Rename package
-   3. add puzzle test
-   4. and body of the class/function where puzzle will be should
+   3. Add puzzle test
+   4. And definition of the class/function where puzzle will be solved
 3. `PuzzleSolution.kt`
    4. Rename package
    5. Add solution(s)
