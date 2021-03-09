@@ -1,4 +1,4 @@
-Copy all files from [Puzzle template folder](https://github.com/igorwojda/kotlin-coding-puzzle/tree/master/misc/template/puzzle) into new puzzle folder and update files accordingly:
+Copy all files from [Puzzle template folder](https://github.com/igorwojda/kotlin-coding-puzzle/tree/main/misc/template/puzzle) into new puzzle folder and update files accordingly:
 
 1. `PuzzleName.md`
    1. Update description (install [Markdown Navigator plugin](https://plugins.jetbrains.com/plugin/7896-markdown-navigator) to have live
