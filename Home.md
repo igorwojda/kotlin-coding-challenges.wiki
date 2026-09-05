@@ -4,7 +4,7 @@
 
 ## Improve your interview game
 1. [Interwiever expectations](https://github.com/igorwojda/kotlin-coding-puzzle/wiki/Interviewer-expectations)
-2. [How to solve coding puzzle?](https://github.com/igorwojda/kotlin-coding-puzzle/wiki/Solving-coding-chalenges)
+2. [How to solve coding puzzle?](https://github.com/igorwojda/kotlin-coding-challenges/wiki/Solving-coding-challenges)
 
 
 ## Contribute
