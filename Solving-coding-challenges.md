@@ -15,7 +15,7 @@ This may sound a bit abstract, so let's translate this method into more concrete
 
 ### Understand the problem
 
-1. Can I rephrase problem using your my own words?
+1. Can I rephrase problem using your own words?
 2. What are the inputs?
 3. What are the outputs?
 4. How should I name the important pieces of data that are a part of the problem?
